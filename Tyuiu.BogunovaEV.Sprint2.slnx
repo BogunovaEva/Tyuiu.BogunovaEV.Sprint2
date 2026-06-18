@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task0.V3.Lib/Tyuiu.BogunovaEV.Sprint2.Task0.V3.Lib.csproj" Id="177d6153-5993-4ae0-a751-c169dd399d12" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task0.V3.Test/Tyuiu.BogunovaEV.Sprint2.Task0.V3.Test.csproj" Id="809a2669-9997-4567-82f5-60c2953f0247" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task0.V3/Tyuiu.BogunovaEV.Sprint2.Task0.V3.csproj" Id="f5f6b4b9-84ff-4433-baea-c0d02c522de3" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task1.V22.ib/Tyuiu.BogunovaEV.Sprint2.Task1.V22.Lib.csproj" Id="ed5630b3-e6eb-4c34-a2fa-661a9389353f" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task1.V22.Test/Tyuiu.BogunovaEV.Sprint2.Task1.V22.Test.csproj" Id="98ef3279-382c-4ed7-b65b-c07b3f85cc01" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task1.V22/Tyuiu.BogunovaEV.Sprint2.Task1.V22.csproj" Id="fdde3e0a-61f2-42e7-8026-1b0855824d74" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task2.V23.Lib/Tyuiu.BogunovaEV.Sprint2.Task2.V23.Lib.csproj" Id="fe700033-6972-424a-a473-9341adab7b35" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task2.V23.Test/Tyuiu.BogunovaEV.Sprint2.Task2.V23.Test.csproj" Id="8c864cf1-c89b-42ab-9a60-48abe5239ee4" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task2.V23/Tyuiu.BogunovaEV.Sprint2.Task2.V23.csproj" Id="b9a61e29-d8f5-49e8-83b7-26f9d1f964b0" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task3.V20.Lib/Tyuiu.BogunovaEV.Sprint2.Task3.V20.Lib.csproj" Id="4c3bf8cc-8a93-4a50-a07d-1a9e0315c981" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task3.V20.Test/Tyuiu.BogunovaEV.Sprint2.Task3.V20.Test.csproj" Id="abe84d8b-dfdf-4b50-98a6-a90f95255f36" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task3.V20/Tyuiu.BogunovaEV.Sprint2.Task3.V20.csproj" Id="14d7a92d-64f8-4e93-b056-c5ba73117cc7" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task4.V30.Lib/Tyuiu.BogunovaEV.Sprint2.Task4.V30.Lib.csproj" Id="cc092ab3-813b-4d73-b062-d2c0659d5b25" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task4.V30.Test/Tyuiu.BogunovaEV.Sprint2.Task4.V30.Test.csproj" Id="423a4659-ff61-450c-bde8-1fa7dbeda43b" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task4.V30/Tyuiu.BogunovaEV.Sprint2.Task4.V30.csproj" Id="62d6afaa-dabf-4154-a36c-d248efa95bd2" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task5.V12.Lib/Tyuiu.BogunovaEV.Sprint2.Task5.V12.Lib.csproj" Id="378ba1de-fa8b-46a1-864e-6e2eae7d6e3b" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task5.V12.Test/Tyuiu.BogunovaEV.Sprint2.Task5.V12.Test.csproj" Id="e994451f-fbe8-41ed-be62-6096360bf41b" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task5.V12/Tyuiu.BogunovaEV.Sprint2.Task5.V12.csproj" Id="2d697e04-1d95-46db-b54d-07baab4a12f5" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task6.V12.Lib/Tyuiu.BogunovaEV.Sprint2.Task6.V12.Lib.csproj" Id="da160ced-4b6c-4057-9510-86af8117351e" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task6.V12.Test/Tyuiu.BogunovaEV.Sprint2.Task6.V12.Test.csproj" Id="36404190-b9e4-4ff2-88ae-aed3e2790d0c" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task6.V12/Tyuiu.BogunovaEV.Sprint2.Task6.V12.csproj" Id="ab92fc42-b432-4736-90b6-cb41f199450b" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task7.V10.Lib/Tyuiu.BogunovaEV.Sprint2.Task7.V10.Lib.csproj" Id="f4393d25-375b-434b-ab49-1fc3f34a3038" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task7.V10.Test/Tyuiu.BogunovaEV.Sprint2.Task7.V10.Test.csproj" Id="6488827f-126f-4dea-a000-c4b4aab9f786" />
+    <Project Path="Tyuiu.BogunovaEV.Sprint2.Task7.V10/Tyuiu.BogunovaEV.Sprint2.Task7.V10.csproj" Id="d4be571c-be30-471d-bcc6-39eede726ca0" />
+  </Folder>
+</Solution>
